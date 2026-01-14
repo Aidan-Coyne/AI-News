@@ -1,0 +1,24 @@
+# Environment Variables
+.env
+.env.local
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Build & Temp
+.tmp/
+dist/
+build/
+coverage/
+
+# Misc
+.DS_Store
+*.log
+credentials.json
+token.json
+browser_artifacts/
+.vscode/

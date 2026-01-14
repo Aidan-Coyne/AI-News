@@ -1,0 +1,8 @@
+playwright
+beautifulsoup4
+requests
+openai
+python-dotenv
+fastapi
+uvicorn
+apscheduler

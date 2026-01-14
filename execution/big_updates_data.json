@@ -1,0 +1,538 @@
+[
+    {
+        "category": "OpenAI",
+        "title": "GPT-5.3 'Garlic'",
+        "description": "Rumored for early 2026, featuring high-density training for 'GPT-6 level' reasoning in a smaller architecture.",
+        "link": "https://openai.com/news",
+        "date": "2026-01-10",
+        "quarter": "Q1 2026"
+    },
+    {
+        "category": "Anthropic",
+        "title": "Claude CoWork",
+        "description": "Autonomous workplace agent capable of planning, executing, and self-correcting tasks.",
+        "link": "https://www.anthropic.com/news/claude-cowork",
+        "date": "2026-01-08",
+        "quarter": "Q1 2026"
+    },
+    {
+        "category": "Google",
+        "title": "Apple & Google Partnership",
+        "description": "Strategic collaboration where Gemini models power the next generation of Apple Foundation Models.",
+        "link": "https://blog.google/technology/partnerships/apple-google-ai",
+        "date": "2026-01-12",
+        "quarter": "Q1 2026"
+    },
+    {
+        "category": "OpenAI",
+        "title": "GPT-5.2 Codex",
+        "description": "Specialized coding model optimized for long-horizon, multi-file engineering and defensive cybersecurity tasks.",
+        "link": "https://openai.com/news/gpt-5-2-codex",
+        "date": "2025-12-15",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "OpenAI",
+        "title": "GPT-5.2 General",
+        "description": "The updated general-purpose model demonstrating state-of-the-art reasoning on the SWE-bench verified.",
+        "link": "https://openai.com/research",
+        "date": "2025-12-10",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "OpenAI",
+        "title": "ChatGPT 'Super-Assistant' Beta",
+        "description": "Initial rollout of the evolved ChatGPT interface, moving from chatbot to universal digital agent.",
+        "link": "https://openai.com/blog",
+        "date": "2025-11-05",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "OpenAI",
+        "title": "Apps SDK for ChatGPT",
+        "description": "Enables developers to build deeply integrated applications directly within the ChatGPT interface.",
+        "link": "https://platform.openai.com/docs",
+        "date": "2025-10-06",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Google",
+        "title": "Gemini 3 Flash Preview",
+        "description": "Frontier-class performance with upgraded visual/spatial reasoning at a significantly reduced cost.",
+        "link": "https://blog.google/technology/ai/gemini-3-flash",
+        "date": "2025-12-10",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Google",
+        "title": "Nano Banana Pro (Gemini 3 Image)",
+        "description": "The advanced AI image generation/editing tool for professionals, offering studio-quality control and text rendering.",
+        "link": "https://nanobananavideo.com",
+        "date": "2025-11-20",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Google",
+        "title": "Gemini 3 Pro Preview",
+        "description": "Google's new flagship model featuring massive long-context understanding and agentic workflow automation.",
+        "link": "https://blog.google/technology/ai/gemini-3",
+        "date": "2025-11-18",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Google",
+        "title": "Gemini Deep Research Agent",
+        "description": "Autonomous agent capable of planning and executing multi-step research synthesis tasks.",
+        "link": "https://deepmind.google/technologies/gemini",
+        "date": "2025-12-05",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Anthropic",
+        "title": "Claude Opus 4.5",
+        "description": "The new standard for complex agentic workflows and 'Infinite Chats' to overcome context limits.",
+        "link": "https://www.anthropic.com/news/claude-opus-4-5",
+        "date": "2025-11-24",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Anthropic",
+        "title": "Claude Haiku 4.5",
+        "description": "High-speed, cost-efficient model matching Sonnet 4's performance for complex tasks.",
+        "link": "https://www.anthropic.com/news/claude-haiku-4-5",
+        "date": "2025-10-15",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Anthropic",
+        "title": "Claude for Life Sciences",
+        "description": "Specialized suite for bioinformatics and regulatory workflows, accelerating drug discovery.",
+        "link": "https://www.anthropic.com/news/life-sciences",
+        "date": "2025-10-20",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Microsoft",
+        "title": "Copilot Studio Autonomous Agents",
+        "description": "Low-code platform for building autonomous agents that act on behalf of users in M365.",
+        "link": "https://news.microsoft.com",
+        "date": "2025-11-15",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Microsoft",
+        "title": "Azure AI Foundry Updates",
+        "description": "New governance and tracing tools for managing agentic AI deployments at enterprise scale.",
+        "link": "https://azure.microsoft.com/updates",
+        "date": "2025-11-19",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Microsoft",
+        "title": "Direct Memory Access for Copilot",
+        "description": "New capabilities allowing Copilot to retain project-specific context and user preferences long-term.",
+        "link": "https://blogs.microsoft.com",
+        "date": "2025-10-01",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Perplexity",
+        "title": "Comet Browser (Android)",
+        "description": "Mobile launch of the AI-native browser, bringing context-aware answers to Android.",
+        "link": "https://blog.perplexity.ai",
+        "date": "2025-11-10",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Perplexity",
+        "title": "Nano Banana Integration",
+        "description": "Pro users gain access to Google's Nano Banana model for high-fidelity image generation.",
+        "link": "https://blog.perplexity.ai",
+        "date": "2025-12-01",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Tools",
+        "title": "Antigravity (Public Preview)",
+        "description": "Google's agentic coding assistant that can plan, execute, and verify tasks across editor and terminal.",
+        "link": "https://codelabs.google.com/antigravity",
+        "date": "2025-11-18",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Tools",
+        "title": "Cursor 2.0",
+        "description": "Major release featuring 'Composer' for multi-step tasks and parallel agent execution.",
+        "link": "https://cursor.sh/blog",
+        "date": "2025-10-25",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "Tools",
+        "title": "Model Context Protocol (MCP) v2",
+        "description": "Standardized protocol adopted by major LLMs for seamless tool data exchange.",
+        "link": "https://modelcontextprotocol.io",
+        "date": "2025-12-01",
+        "quarter": "Q4 2025"
+    },
+    {
+        "category": "OpenAI",
+        "title": "O1 Full Release",
+        "description": "Reasoning-focused 'Orion' model series exits preview, enabling deep chain-of-thought capabilities.",
+        "link": "https://openai.com/index/o1-full",
+        "date": "2025-09-15",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "OpenAI",
+        "title": "Sora 2 (Teaser)",
+        "description": "Preview of the next-gen video model with synchronized audio and improved physics.",
+        "link": "https://openai.com/sora",
+        "date": "2025-09-20",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "OpenAI",
+        "title": "GPT-4o Fine-Tuning",
+        "description": "Enterprises gain ability to fine-tune the flagship omni model for domain-specific tasks.",
+        "link": "https://openai.com/blog",
+        "date": "2025-08-25",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "Anthropic",
+        "title": "Claude Sonnet 4.5",
+        "description": "Set new records in coding and reasoning benchmarks. Launched alongside the Claude Agent SDK.",
+        "link": "https://www.anthropic.com/news/claude-sonnet-4-5",
+        "date": "2025-09-29",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "Anthropic",
+        "title": "Claude Opus 4.1",
+        "description": "Incremental update improving tool-use response times and coding accuracy on SWE-bench.",
+        "link": "https://www.anthropic.com/news",
+        "date": "2025-08-05",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "Anthropic",
+        "title": "Claude Enterprise Plan",
+        "description": "New tier with expanded 500k context window and GitHub integration for large teams.",
+        "link": "https://www.anthropic.com/enterprise",
+        "date": "2025-09-04",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "Google",
+        "title": "Pixel 10 Series",
+        "description": "Launch of Pixel 10 powered by Tensor G5, specifically optimized to run Gemini Nano models locally.",
+        "link": "https://blog.google/products/pixel",
+        "date": "2025-08-15",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "Google",
+        "title": "Uno Nano Banana (Gemini 2.5 Image)",
+        "description": "Public release of the high-fidelity image generation model, precursor to the Pro version.",
+        "link": "https://blog.google/technology",
+        "date": "2025-08-26",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "Google",
+        "title": "Gemini Live Expansion",
+        "description": "Real-time conversational AI rollout to all Android users without a subscription.",
+        "link": "https://blog.google/products/android",
+        "date": "2025-09-10",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "Microsoft",
+        "title": "Dynamics 365 Agents",
+        "description": "Autonomous agents for supply chain and finance automation integrated into Dynamics 365.",
+        "link": "https://news.microsoft.com",
+        "date": "2025-09-01",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "Microsoft",
+        "title": "Python in Excel (General Availability)",
+        "description": "Full release allowing users to run Python scripts directly within Excel workbooks using Copilot.",
+        "link": "https://techcommunity.microsoft.com",
+        "date": "2025-08-18",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "Perplexity",
+        "title": "Comet AI Browser",
+        "description": "Launch of the first AI-native desktop browser, merging browsing with intelligent agent assistance.",
+        "link": "https://blog.perplexity.ai/comet",
+        "date": "2025-07-20",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "Perplexity",
+        "title": "Sovereign AI Partnership",
+        "description": "Collaboration with NVIDIA to support EU data residency and 24 official languages.",
+        "link": "https://blog.perplexity.ai",
+        "date": "2025-07-15",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "Tools",
+        "title": "Cursor 1.5",
+        "description": "Introduced native OS notifications and deeper Linear integration for background agents.",
+        "link": "https://cursor.sh/changelog",
+        "date": "2025-08-25",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "Tools",
+        "title": "Antigravity Alpha",
+        "description": "Closed alpha release of Google's agentic IDE to select partners.",
+        "link": "#",
+        "date": "2025-08-01",
+        "quarter": "Q3 2025"
+    },
+    {
+        "category": "OpenAI",
+        "title": "GPT-5 Announcement",
+        "description": "Official confirmation of the next-gen model focused on multimodal reasoning accuracy.",
+        "link": "https://openai.com/blog",
+        "date": "2025-06-15",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "OpenAI",
+        "title": "Codex Web",
+        "description": "Launch of a cloud-based coding environment facilitating asynchronous coding agents.",
+        "link": "https://openai.com/codex",
+        "date": "2025-05-20",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "OpenAI",
+        "title": "Acquisition of 'io'",
+        "description": "Strategic acquisition of Jony Ive's design firm to build consumer AI hardware.",
+        "link": "https://nytimes.com",
+        "date": "2025-05-10",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "Anthropic",
+        "title": "Claude Sonnet 4",
+        "description": "Mid-tier model update optimizing for speed and wider access, beating Sonnet 3.5 benchmarks.",
+        "link": "https://www.anthropic.com/news",
+        "date": "2025-05-22",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "Anthropic",
+        "title": "Claude Opus 4",
+        "description": "Major reasoning update with a 200k context window, available on all major cloud platforms.",
+        "link": "https://www.anthropic.com/news",
+        "date": "2025-05-22",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "Anthropic",
+        "title": "Claude Code (GA)",
+        "description": "General availability of the coding tool for debugging and codebase understanding.",
+        "link": "https://www.anthropic.com/news",
+        "date": "2025-05-15",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "Google",
+        "title": "Gemini 2.5 Flash",
+        "description": "Optimized model for speed/efficiency with 1M context, launched at Google I/O.",
+        "link": "https://blog.google/technology/ai",
+        "date": "2025-05-14",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "Google",
+        "title": "Project Astra",
+        "description": "Demonstration of the universal AI agent capable of seeing, hearing, and remembering context.",
+        "link": "https://deepmind.google/technologies",
+        "date": "2025-05-14",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "Google",
+        "title": "Veo and Imagen 3",
+        "description": "Generative video and highest quality text-to-image models released to select creators.",
+        "link": "https://deepmind.google/technologies",
+        "date": "2025-05-14",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "Microsoft",
+        "title": "Microsoft Build: Agentic AI",
+        "description": "Unveiling of new agent orchestration capabilities in Azure AI Studio.",
+        "link": "https://news.microsoft.com/build-2025",
+        "date": "2025-05-21",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "Microsoft",
+        "title": "Copilot+ PCs Launch",
+        "description": "Release of surface devices with integrated NPUs for local AI processing.",
+        "link": "https://blogs.windows.com",
+        "date": "2025-05-20",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "Microsoft",
+        "title": "Phi-4 Mini",
+        "description": "Powerful small language model optimized for mobile and edge devices.",
+        "link": "https://azure.microsoft.com",
+        "date": "2025-04-23",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "Perplexity",
+        "title": "Deep Research Mode",
+        "description": "Integration of extended multi-step analysis capabilities into the core Sonar engine.",
+        "link": "https://blog.perplexity.ai",
+        "date": "2025-04-10",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "Perplexity",
+        "title": "Enterprise Pro",
+        "description": "Launch of enterprise-tier SOC2 compliant plans for large organizations.",
+        "link": "https://blog.perplexity.ai",
+        "date": "2025-04-15",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "Tools",
+        "title": "Cursor 0.5 'Agent Revolution'",
+        "description": "Introduction of background agents and unified request-based pricing.",
+        "link": "https://cursor.sh/blog",
+        "date": "2025-05-01",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "Tools",
+        "title": "Vibe Coding Framework",
+        "description": "New open-source framework for building intuitively guided AI coding agents.",
+        "link": "https://github.com/vibe-coding",
+        "date": "2025-06-01",
+        "quarter": "Q2 2025"
+    },
+    {
+        "category": "OpenAI",
+        "title": "Sora Public Access",
+        "description": "Wider rollout of the text-to-video model to creative professionals.",
+        "link": "https://openai.com/sora",
+        "date": "2025-02-20",
+        "quarter": "Q1 2025"
+    },
+    {
+        "category": "OpenAI",
+        "title": "Voice Engine Preview",
+        "description": "Limited preview of synthetic voice generation technology for accessibility.",
+        "link": "https://openai.com/blog",
+        "date": "2025-03-29",
+        "quarter": "Q1 2025"
+    },
+    {
+        "category": "OpenAI",
+        "title": "Memory for ChatGPT",
+        "description": "Feature allowing ChatGPT to remember user preferences and details across conversations.",
+        "link": "https://openai.com/blog",
+        "date": "2025-02-13",
+        "quarter": "Q1 2025"
+    },
+    {
+        "category": "Google",
+        "title": "Gemini 2.0 Pro",
+        "description": "General availability of the highly capable Gemini 2.0 Pro with enhanced reasoning.",
+        "link": "https://blog.google/technology/ai",
+        "date": "2025-02-15",
+        "quarter": "Q1 2025"
+    },
+    {
+        "category": "Google",
+        "title": "Gemma 3 Open Models",
+        "description": "Release of the next generation of state-of-the-art open models for researchers.",
+        "link": "https://blog.google/technology/developers",
+        "date": "2025-02-21",
+        "quarter": "Q1 2025"
+    },
+    {
+        "category": "Google",
+        "title": "NotebookLM Update",
+        "description": "Major update integrating generative AI more deeply into student/researcher workflows.",
+        "link": "https://blog.google/technology/ai",
+        "date": "2025-01-25",
+        "quarter": "Q1 2025"
+    },
+    {
+        "category": "Anthropic",
+        "title": "Claude 3.5 Sonnet",
+        "description": "The industry-defining release that set new standards for coding and nuance.",
+        "link": "https://www.anthropic.com/news",
+        "date": "2025-03-01",
+        "quarter": "Q1 2025"
+    },
+    {
+        "category": "Anthropic",
+        "title": "Claude for Healthcare",
+        "description": "HIPAA-compliant suite for healthcare providers and payers.",
+        "link": "https://www.anthropic.com/news",
+        "date": "2025-03-10",
+        "quarter": "Q1 2025"
+    },
+    {
+        "category": "Microsoft",
+        "title": "Copilot for Finance",
+        "description": "Public preview of Copilot capabilities tailored for financial professionals in Excel.",
+        "link": "https://blogs.microsoft.com",
+        "date": "2025-02-29",
+        "quarter": "Q1 2025"
+    },
+    {
+        "category": "Microsoft",
+        "title": "Azure AI Speech Updates",
+        "description": "New multilingual speech capabilities and deeper integration with OpenAI's Whisper.",
+        "link": "https://azure.microsoft.com",
+        "date": "2025-03-05",
+        "quarter": "Q1 2025"
+    },
+    {
+        "category": "Perplexity",
+        "title": "Perplexity Assistant",
+        "description": "Multimodal agent capable of performing specific device-level actions.",
+        "link": "https://blog.perplexity.ai",
+        "date": "2025-01-15",
+        "quarter": "Q1 2025"
+    },
+    {
+        "category": "Perplexity",
+        "title": "Sonar Model Platform",
+        "description": "Launch of the proprietary Sonar models built on Llama 3.",
+        "link": "https://blog.perplexity.ai",
+        "date": "2025-02-11",
+        "quarter": "Q1 2025"
+    },
+    {
+        "category": "Tools",
+        "title": "Cursor Auto-Fix",
+        "description": "Smart error detection and auto-fixing capabilities introduced in the editor.",
+        "link": "https://cursor.sh/blog",
+        "date": "2025-03-11",
+        "quarter": "Q1 2025"
+    },
+    {
+        "category": "Tools",
+        "title": "LangGraph v1.0",
+        "description": "Stable release of the graph-based orchestration framework for agentic workflows.",
+        "link": "https://blog.langchain.dev",
+        "date": "2025-01-10",
+        "quarter": "Q1 2025"
+    }
+]
